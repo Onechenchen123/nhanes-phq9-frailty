@@ -1,0 +1,6 @@
+# Python 3.12 tested
+numpy
+pandas
+matplotlib
+Pillow
+# R cross-check: R 4.6 + survey package (tested with survey 4.5)

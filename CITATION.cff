@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and this repository snapshot."
+title: "Reproducible analysis code for PHQ-9 depressive symptoms and deficit-accumulation frailty, NHANES 2005-2018"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+year: 2026
+version: 1.0.0
+license: MIT
