@@ -20,7 +20,7 @@ ax.errorbar(np.arange(len(x)), y, yerr=[lo,hi], fmt="none", ecolor="#333333", el
 for i,(yy,ll,hh) in enumerate(zip(y,lo,hi)):
     ax.text(i, yy+hh+0.9, f"{yy:.1f}%", ha="center", va="bottom", fontsize=8.3, color="#222222")
 ax.set_xticks(np.arange(len(x))); ax.set_xticklabels([str(int(v)) for v in x])
-ax.set_xlabel("PHQ-9 score (covariates fixed at observed values; survey-weighted standardisation)", fontsize=10.2, labelpad=8)
+ax.set_xlabel("PHQ-9 score", fontsize=10.8, labelpad=8)
 ax.set_ylabel("Adjusted marginal prevalence of frailty, %", fontsize=10.5, labelpad=8)
 ax.set_title("Model-standardised frailty prevalence across the PHQ-9 symptom continuum", fontsize=11.3, pad=12)
 ax.set_ylim(0, 68)

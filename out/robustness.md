@@ -1,17 +1,18 @@
-# 稳健性分析（每 5 分 PHQ-9 对衰弱的 OR，均用设计效应方差）
+# Sensitivity summary (current as of 23 December 2026)
 
-| 分析 | OR (95% CI) |
-|---|---|
-| 仅 60–79 岁（N=9342） | 2.48 (2.25-2.73) |
-| 排除 PHQ-9=0（N=7133） | 2.07 (1.89-2.28) |
-| 仅 D 周期（N=1273） | 2.91 (2.08-4.09) |
-| 仅 E 周期（N=1796） | 3.04 (2.20-4.19) |
-| 仅 F 周期（N=1715） | 2.93 (2.36-3.64) |
-| 仅 G 周期（N=1503） | 2.76 (2.20-3.46) |
-| 仅 H 周期（N=1607） | 2.13 (1.78-2.55) |
-| 仅 I 周期（N=1628） | 2.43 (2.18-2.70) |
-| 仅 J 周期（N=1789） | 2.66 (2.10-3.37) |
-| FI 逐条剔除（42 次重算，M3） | OR 范围 2.46–2.66，中位 2.56 |
+This file summarizes the final design-based sensitivity analyses reported with the revised manuscript. It supersedes an earlier exploratory `robustness.md` generated during the first release snapshot.
 
-- 主分析 M4：N=11311。
-- 分周期结果见上表；若各周期方向一致，说明不是单一周期的偶然。
+| Analysis | N | OR per 5 PHQ-9 points (95% CI) |
+|---|---:|---:|
+| Primary Model 4, 42-item FI | 11,311 | 2.47 (2.26–2.69) |
+| Age 60–79 only | 9,342 | 2.48 (2.25–2.73) |
+| Excluding PHQ-9 = 0 | 7,133 | 2.07 (1.89–2.28) |
+| FI excluding sleep disturbance (SLQ050) | 11,311 | 2.38 (2.19–2.58) |
+| FI excluding nocturnal awakenings (HOD050) | 11,311 | 2.49 (2.29–2.71) |
+| FI excluding both sleep items | 11,311 | 2.44 (2.24–2.66) |
+| Restricted 38-item FI (excluding HUQ010, SLQ050, HOD050, WHQ030) | 11,258 | 2.36 (2.17–2.56) |
+| Restricted 18-item FI (also excluding 20 ADL items) | 11,233 | 1.73 (1.60–1.87) |
+| Primary Model 4 + recorded antidepressant use (PHQ-9 term) | 11,311 | 2.28 (2.09–2.49) |
+| Complete-case analysis | 10,114 | 2.43 (2.21–2.67) |
+
+Additional results: cycle-specific estimates, leave-one-item-out range and continuous-FI mean difference are in `results/extra_sensitivity_results.json`, manuscript Table 3, and Supplementary Table S8. The earlier leave-one-item-out numbers computed under Model 3 in the first snapshot are not the final estimates.
